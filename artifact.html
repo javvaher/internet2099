@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terminal 0417 · Internet 2099</title>
+<meta name="description" content="A pocket shrine, consulted before meals, after waking and during conversations with other people.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body data-page="artifact">
+<a class="skip" href="#main">Skip to the exhibit</a>
+<header class="bar">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span><b>INTERNET 2099</b><small>Museum of Early Digital Humanity</small></span></a>
+  <div class="bar-tools">
+    <span class="prog"></span>
+    <button class="chip" id="snd" type="button" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span class="t">Effects on</span></button>
+    <button class="chip" id="roomtone" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span class="t">Room tone</span></button>
+    <button class="chip menu-btn" type="button" aria-expanded="false" aria-controls="archnav">Archive <span aria-hidden="true">☰</span></button>
+  </div>
+</header>
+<nav id="archnav" class="archnav" aria-label="Museum chambers">
+<h2>Arrival</h2><ul>
+<li><a href="index.html" data-room="index">Foyer</a></li>
+<li><a href="artifact.html" data-room="artifact" aria-current="page">Terminal 0417</a></li>
+</ul>
+<h2>Communication</h2><ul>
+<li><a href="communication.html" data-room="communication">Lost Messages</a></li>
+<li><a href="language-lab.html" data-room="language-lab">The Language Lab</a></li>
+</ul>
+<h2>Identity</h2><ul>
+<li><a href="identity.html" data-room="identity">Identity: Profiles</a></li>
+</ul>
+<h2>Emotion</h2><ul>
+<li><a href="emotion.html" data-room="emotion">Emotion: Tone Decoder</a></li>
+</ul>
+<h2>Entertainment</h2><ul>
+<li><a href="theatre.html" data-room="theatre">The Short-Form Theatre</a></li>
+<li><a href="attention-machine.html" data-room="attention-machine">The Attention Machine</a></li>
+</ul>
+<h2>AI</h2><ul>
+<li><a href="ai-gallery.html" data-room="ai-gallery">The AI Gallery</a></li>
+</ul>
+<h2>Memory</h2><ul>
+<li><a href="footprints.html" data-room="footprints">Digital Footprints</a></li>
+<li><a href="human-archive.html" data-room="human-archive">The Human Archive</a></li>
+</ul>
+<h2>The Lives We Left Online</h2><ul>
+<li><a href="future-postcard.html" data-room="future-postcard">Future Postcard</a></li>
+<li><a href="lives.html" data-room="lives">The Lives We Left Online</a></li>
+</ul>
+<h2>Visitor services</h2><ul>
+<li><a href="archive-map.html" data-room="archive-map">Archive Map</a></li>
+<li><a href="curators-office.html" data-room="curators-office">Curators’ Office</a></li>
+</ul>
+</nav>
+<main id="main" class="chamber">
+  <header class="chamber-head">
+    <p class="cat">Artifact inspector · Acc. no. 2026.0417</p>
+    <h1>Terminal 0417</h1>
+    <p class="lede">The case is open. Turn the terminal, move closer to wake it, then open its applications. Every app works. The museum’s interpretation of each one appears beside it.</p>
+  </header>
+  <div class="inspect">
+    <div class="stage3d" id="stage">
+      <div class="approach">
+        <label for="near">Approach the terminal</label>
+        <input type="range" id="near" min="0" max="100" value="20" aria-describedby="near-hint">
+        <span class="vh" id="near-hint">Move closer to wake the screen.</span>
+      </div>
+      <div class="float">
+      <div class="rig ip" id="rig">
+        <div class="face back" aria-hidden="true">
+          <div class="plateau"><span class="cam-glass"><i class="clens l1"></i><i class="clens l2"></i><i class="clens l3"></i></span><i class="flash"></i><i class="lidar"></i><i class="mic"></i></div>
+          <span class="magsafe"></span>
+          <p class="tag-back">ACC. 2026.0417<br>HANDLE WITH GLOVES</p>
+        </div>
+        <i class="sbtn act" aria-hidden="true"></i><i class="sbtn vup" aria-hidden="true"></i><i class="sbtn vdn" aria-hidden="true"></i><i class="sbtn pwr" aria-hidden="true"></i><i class="sbtn camctl" aria-hidden="true"></i>
+        <div class="face front">
+          <div class="screen ip-screen" id="screen" role="region" aria-label="Terminal screen">
+            <span class="island" id="island" aria-hidden="true"><span class="isl-art"></span><span class="isl-wave"><i></i><i></i><i></i><i></i></span></span>
+            <div class="sb" id="sb" aria-hidden="true">
+              <span class="sb-time">21:47</span>
+              <span class="sb-icons"><svg viewBox="0 0 18 12" width="17" height="11"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1" opacity=".35"/></svg><svg viewBox="0 0 16 12" width="15" height="11"><path d="M8 11.5 5.6 9a3.4 3.4 0 0 1 4.8 0z"/><path d="M3.6 7a6.2 6.2 0 0 1 8.8 0l-1.2 1.2a4.5 4.5 0 0 0-6.4 0z"/><path d="M1.4 4.8a9.3 9.3 0 0 1 13.2 0l-1.2 1.2a7.6 7.6 0 0 0-10.8 0z"/></svg><span class="batt"><i style="width:41%"></i></span></span>
+            </div>
+            <section class="view v-sleep on" id="v-sleep"><button class="wakebtn" id="wake" type="button">Tap to wake</button></section>
+            <section class="view v-lock2" id="v-lock">
+              <p class="lk-date">Thursday 12 November</p>
+              <p class="lk-time">21:47</p>
+              <div class="lk-notes">
+                <button class="lk-note" type="button" data-open="messages"><span class="ni" style="background:linear-gradient(#5be28b,#28b562)"></span><span class="nt"><b>Mama</b><small>did you eat?</small></span><span class="nw">now</span></button>
+                <button class="lk-note" type="button" data-open="messages"><span class="ni" style="background:linear-gradient(#5be28b,#28b562)"></span><span class="nt"><b>Uni Project Group</b><small>3 new messages</small></span><span class="nw">9m</span></button>
+              </div>
+              <button class="lk-round l" id="torch" type="button" aria-label="Flashlight" aria-pressed="false"><svg viewBox="0 0 24 24" width="18"><path d="M9 2h6v4l-1.5 3v12h-3V9L9 6z" fill="currentColor"/></svg></button>
+              <button class="lk-round r" id="lkcam" type="button" aria-label="Camera"><svg viewBox="0 0 24 24" width="18"><path d="M4 8h3l2-3h6l2 3h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="13" r="3.3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+              <div class="slide" id="slide">
+                <button class="knob" id="knob" type="button" aria-label="Slide to unlock. Press Enter to unlock."><svg viewBox="0 0 24 24" width="20"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                <span class="slide-t" aria-hidden="true">slide to unlock</span>
+              </div>
+            </section>
+            <section class="view v-home2" id="v-home" aria-label="Home screen">
+              <button class="widget" type="button" data-app="weather" aria-label="Weather widget: Sharjah, 26 degrees, clear">
+                <span class="w-top"><span><span class="w-city">Sharjah <svg viewBox="0 0 10 10" width="8"><path d="M1 5l8-4-3 8-1-3z" fill="#fff"/></svg></span><span class="w-temp">26°</span></span>
+                <span class="w-sub"><span class="moon" aria-hidden="true"></span>Clear<br>H:29° L:21°</span></span>
+                <span class="w-hours"><span>Now<b>26°</b></span><span>22<b>25°</b></span><span>23<b>24°</b></span><span>00<b>23°</b></span><span>01<b>22°</b></span></span>
+              </button>
+              <div class="apps2" id="apps"></div>
+              <p class="pgdots" aria-hidden="true"><i class="on"></i><i></i></p>
+              <div class="dock" id="dock"></div>
+            </section>
+            <section class="view v-app2 light" id="v-messages">
+              <div class="ah"><button type="button" class="home">‹ Home</button><span class="ah-av">M</span><b>Mama</b><span></span></div>
+              <div class="thread">
+                <p class="tday">Today 21:46</p>
+                <p class="bubble2 in">did you eat?</p>
+                <p class="bubble2 out">yes</p>
+                <p class="bubble2 in">what did you eat</p>
+                <p class="bubble2 out">…food</p>
+                <p class="bubble2 in">😒</p>
+                <p class="tday">Read 21:47</p>
+                <a class="thread-link" href="communication.html">Open every thread in Lost Messages →</a>
+              </div>
+              <div class="composer" aria-hidden="true"><span>Text message</span></div>
+            </section>
+            <section class="view v-app2" id="v-photos">
+              <div class="ah"><button type="button" class="home">‹ Home</button><b>Library</b><span class="ah-n">4,186</span></div>
+              <div class="photos" id="photos"></div>
+              <p class="app-note">Tap a photo to read the museum’s label.</p>
+            </section>
+            <section class="view v-app2 notes2" id="v-notes">
+              <div class="ah"><button type="button" class="home">‹ Notes</button><b></b><span class="ah-done">Done</span></div>
+              <label class="vh" for="note">Note</label>
+              <textarea id="note" maxlength="600"></textarea>
+              <p class="app-note">Saved on this device only.</p>
+            </section>
+            <section class="view v-app2" id="v-steps">
+              <div class="ah"><button type="button" class="home">‹ Home</button><b>Activity</b><span></span></div>
+              <div class="ring" id="ring"><span><b id="stepn">4,212</b>of 10,000 steps</span></div>
+              <button class="pill" type="button" id="walk">Walk around the gallery</button>
+            </section>
+            <section class="view v-app2" id="v-calc">
+              <div class="ah"><button type="button" class="home">‹ Home</button><b></b><span></span></div>
+              <div class="calc" id="calc"><output id="cout" aria-live="polite">0</output></div>
+            </section>
+            <section class="view v-app2" id="v-alarms">
+              <div class="ah"><button type="button" class="home">‹ Home</button><b>Alarms</b><span>+</span></div>
+              <div id="alarms"></div>
+              <p class="app-note" id="alarm-sum"></p>
+            </section>
+            <section class="view v-app2 light" id="v-settings">
+              <div class="ah"><button type="button" class="home">‹ Home</button><b>Settings</b><span></span></div>
+              <div class="group">
+                <div class="setrow"><span>Screen time today</span><b>6h 12m</b></div>
+                <div class="setrow"><span>Most used</span><span>Messages</span></div>
+                <div class="setrow"><span>Battery</span><span>41%</span></div>
+              </div>
+              <div class="group">
+                <div class="setrow"><label for="dark">Dim the screen</label><input type="checkbox" id="dark" class="tgl"></div>
+                <div class="setrow"><span>Software</span><span>Last updated 2026</span></div>
+              </div>
+            </section>
+            <section class="view v-app2 wx" id="v-weather">
+              <div class="ah"><button type="button" class="home">‹ Home</button><b></b><span></span></div>
+              <p class="wx-city">Sharjah</p><p class="wx-t">26°</p><p class="wx-c">Clear · H:29° L:21°</p>
+              <div class="wx-card"><p class="wx-h">Clear tonight. Light breeze from the Gulf.</p>
+                <div class="wx-row"><span>Now<i class="wm"></i><b>26°</b></span><span>22<i class="wm"></i><b>25°</b></span><span>23<i class="wm"></i><b>24°</b></span><span>00<i class="wm"></i><b>23°</b></span><span>01<i class="wm"></i><b>22°</b></span><span>06<i class="ws"></i><b>21°</b></span></div></div>
+              <div class="wx-card wx-grid"><span>Humidity<b>58%</b></span><span>Wind<b>11 km/h</b></span><span>UV index<b>0</b></span><span>Sunrise<b>06:38</b></span></div>
+              <p class="app-note">Recovered reading. Fictional data for a November evening.</p>
+            </section>
+            <section class="view v-app2 maps" id="v-maps">
+              <div class="map-sheet"><button type="button" class="home">‹ Home</button></div>
+              <svg class="mapsvg" viewBox="0 0 220 420" aria-label="Fictional map of the Sharjah waterfront with a pin on the museum">
+                <rect width="220" height="420" fill="#eae6dc"/>
+                <path d="M0 0h70c10 60-30 90-10 150s50 70 30 140-60 80-90 130H0z" fill="#9cc9e4"/>
+                <path d="M120 60c30 30 70 20 100 50v40c-40-10-70 10-100-20z" fill="#9cc9e4"/>
+                <path d="M60 0v420M100 0c10 120 40 200 30 420M0 210h220M140 0l40 420M0 330h220M160 130h60" stroke="#fff" stroke-width="7" fill="none"/>
+                <path d="M100 0c10 120 40 200 30 420" stroke="#f6cf63" stroke-width="5" fill="none"/>
+                <rect x="150" y="230" width="40" height="30" rx="4" fill="#cfe3bf"/><rect x="80" y="350" width="34" height="40" rx="4" fill="#cfe3bf"/>
+                <text x="150" y="226" font-size="8" fill="#5d7a4a">Park</text><text x="8" y="120" font-size="8" fill="#3d7aa6">Khalid Lagoon</text>
+                <g class="pin" transform="translate(118 200)"><circle r="16" fill="rgba(10,132,255,.18)"/><circle r="7" fill="#0a84ff" stroke="#fff" stroke-width="2.5"/></g>
+              </svg>
+              <div class="map-card"><b>Museum of Early Digital Humanity</b><small>Level −3 · You are here · 2099</small><button type="button" class="pill-blue" id="route">Directions</button></div>
+            </section>
+            <section class="view v-app2 music" id="v-music">
+              <div class="ah"><button type="button" class="home">‹ Home</button><b></b><span></span></div>
+              <div class="cover-art" aria-hidden="true"><span></span></div>
+              <p class="m-title">Recovered Melody No. 4</p><p class="m-artist">Unknown · c. 2026</p>
+              <div class="m-bar"><i id="mprog"></i></div>
+              <div class="m-time"><span id="mcur">0:00</span><span>0:04</span></div>
+              <div class="m-ctrl"><button type="button" aria-label="Previous" id="mprev">⏮</button><button type="button" id="mplay" aria-label="Play">▶</button><button type="button" aria-label="Next" id="mnext">⏭</button></div>
+              <audio id="track" src="assets/audio/voicenote.mp3" preload="none"></audio>
+            </section>
+            <section class="view v-app2 light cal" id="v-calendar">
+              <div class="ah"><button type="button" class="home">‹ Home</button><b>November 2026</b><span></span></div>
+              <div class="cal-grid" id="calgrid"></div>
+              <div class="cal-events">
+                <p><i style="background:#ff9f0a"></i><b>CSS stage due</b><small>End of week 11</small></p>
+                <p><i style="background:#34c759"></i><b>Group meeting</b><small>21:00 · Uni Project Group</small></p>
+                <p><i style="background:#0a84ff"></i><b>Call Mama back</b><small>Every day, apparently</small></p>
+              </div>
+            </section>
+            <div class="toast" id="toast" role="status"></div>
+            <button class="homebar" id="homebar" type="button" aria-label="Go to home screen"></button>
+          </div>
+        </div>
+      </div>
+      </div>
+      <div class="controls3d">
+        <button class="chip" type="button" id="rl">⟲ Turn left</button>
+        <button class="chip" type="button" id="flip">Turn over</button>
+        <button class="chip" type="button" id="lockbtn">⏻ Lock</button>
+        <button class="chip" type="button" id="rr">Turn right ⟳</button>
+      </div>
+    </div>
+
+    <div class="stack" aria-live="polite">
+      <div class="label spec">
+        <p class="acc" id="a-acc">Acc. 2026.0417 · Whole object</p>
+        <h2 id="a-t">Early Personal Network Terminal</h2>
+        <p class="reading" id="a-s"></p>
+        <span class="truth s">Speculative 2099</span>
+      </div>
+      <div class="label">
+        <p class="acc">What it actually was</p>
+        <p id="a-v"></p>
+        <span class="truth v">Verified history</span>
+      </div>
+      <div class="label" style="border-left-color:var(--line2)">
+        <p class="acc">How to inspect</p>
+        <p>Drag the terminal to turn it, or use the buttons. Slide “Approach” to wake it, then drag the slider on the lock screen to unlock. Tap the bar at the bottom of the screen to go home.</p>
+        <span class="truth r">Reconstructed exhibit · fictional interface</span>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="mono">Three levels of truth in this museum</p>
+      <div class="legend"><span class="truth v">Verified history</span><span class="truth r">Reconstructed exhibit</span><span class="truth s">Speculative 2099</span></div>
+      <p>Every image, sound and film in this museum is original. Nothing you write here leaves your device.</p>
+    </div>
+    <nav class="walk" aria-label="Walk to the next room"><a class="btn" href="index.html"><span aria-hidden="true">←</span> Foyer</a><a class="btn primary" href="communication.html">Next: Lost Messages <span class="arr" aria-hidden="true">→</span></a></nav>
+  </div>
+</footer>
+<div class="seam" aria-hidden="true"></div>
+<audio id="hum" src="assets/audio/hum.mp3" loop preload="none"></audio>
+<script src="js/core.js?v=9"></script>
+<script src="js/pages/artifact.js?v=9"></script>
+</body>
+</html>

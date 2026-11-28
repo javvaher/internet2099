@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lives We Left Online · Internet 2099</title>
+<meta name="description" content="What the archive cannot hold.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body data-page="lives" class="lives-body">
+<a class="skip" href="#main">Skip to the exhibit</a>
+<header class="bar">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span><b>INTERNET 2099</b><small>Museum of Early Digital Humanity</small></span></a>
+  <div class="bar-tools">
+    <span class="prog"></span>
+    <button class="chip" id="snd" type="button" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span class="t">Effects on</span></button>
+    <button class="chip" id="roomtone" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span class="t">Room tone</span></button>
+    <button class="chip menu-btn" type="button" aria-expanded="false" aria-controls="archnav">Archive <span aria-hidden="true">☰</span></button>
+  </div>
+</header>
+<nav id="archnav" class="archnav" aria-label="Museum chambers">
+<h2>Arrival</h2><ul>
+<li><a href="index.html" data-room="index">Foyer</a></li>
+<li><a href="artifact.html" data-room="artifact">Terminal 0417</a></li>
+</ul>
+<h2>Communication</h2><ul>
+<li><a href="communication.html" data-room="communication">Lost Messages</a></li>
+<li><a href="language-lab.html" data-room="language-lab">The Language Lab</a></li>
+</ul>
+<h2>Identity</h2><ul>
+<li><a href="identity.html" data-room="identity">Identity: Profiles</a></li>
+</ul>
+<h2>Emotion</h2><ul>
+<li><a href="emotion.html" data-room="emotion">Emotion: Tone Decoder</a></li>
+</ul>
+<h2>Entertainment</h2><ul>
+<li><a href="theatre.html" data-room="theatre">The Short-Form Theatre</a></li>
+<li><a href="attention-machine.html" data-room="attention-machine">The Attention Machine</a></li>
+</ul>
+<h2>AI</h2><ul>
+<li><a href="ai-gallery.html" data-room="ai-gallery">The AI Gallery</a></li>
+</ul>
+<h2>Memory</h2><ul>
+<li><a href="footprints.html" data-room="footprints">Digital Footprints</a></li>
+<li><a href="human-archive.html" data-room="human-archive">The Human Archive</a></li>
+</ul>
+<h2>The Lives We Left Online</h2><ul>
+<li><a href="future-postcard.html" data-room="future-postcard">Future Postcard</a></li>
+<li><a href="lives.html" data-room="lives" aria-current="page">The Lives We Left Online</a></li>
+</ul>
+<h2>Visitor services</h2><ul>
+<li><a href="archive-map.html" data-room="archive-map">Archive Map</a></li>
+<li><a href="curators-office.html" data-room="curators-office">Curators’ Office</a></li>
+</ul>
+</nav>
+<main id="main" class="chamber">
+  <header class="chamber-head">
+    <p class="cat">Wing VII · Finale</p>
+    <h1>The Lives We Left Online</h1>
+    <p class="lede">The gallery lights go out. Below is a city of 2026, every window a life. Their messages rise into the night like lanterns. Click anywhere in the sky to catch one.</p>
+  </header>
+  <div class="night" id="night">
+    <canvas id="city" aria-hidden="true"></canvas>
+    <div class="catch" id="catch"></div>
+    <p class="night-hint" id="nhint" aria-hidden="true">Click anywhere to catch a message</p>
+  </div>
+  <p class="finale-line">The archive remembers what survives. The visitor decides what matters.</p>
+  <p style="text-align:center"><span class="truth r">Reconstructed exhibit · fictional moments</span></p>
+  <section style="margin-top:3rem" aria-labelledby="cat-h">
+    <h2 id="cat-h">Catalogue of caught messages</h2>
+    <p style="color:var(--mute)">Each one can also be opened from here.</p>
+    <ol class="catalogue" id="catalogue"></ol>
+  </section>
+  <div class="row" style="justify-content:center;margin-top:2.5rem">
+    <a class="btn primary" href="future-postcard.html">Send your own lantern <span class="arr" aria-hidden="true">→</span></a>
+    <a class="btn" href="archive-map.html">See the path you took</a>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="mono">Three levels of truth in this museum</p>
+      <div class="legend"><span class="truth v">Verified history</span><span class="truth r">Reconstructed exhibit</span><span class="truth s">Speculative 2099</span></div>
+      <p>Every image, sound and film in this museum is original. Nothing you write here leaves your device.</p>
+    </div>
+    <nav class="walk" aria-label="Walk to the next room"><a class="btn" href="future-postcard.html"><span aria-hidden="true">←</span> Future Postcard</a><a class="btn primary" href="archive-map.html">Next: Archive Map <span class="arr" aria-hidden="true">→</span></a></nav>
+  </div>
+</footer>
+<div class="seam" aria-hidden="true"></div>
+<audio id="hum" src="assets/audio/hum.mp3" loop preload="none"></audio>
+<script src="js/core.js?v=9"></script>
+<script src="js/pages/lives.js?v=9"></script>
+</body>
+</html>

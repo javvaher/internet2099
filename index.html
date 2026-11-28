@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Museum of Early Digital Humanity · Internet 2099</title>
+<meta name="description" content="A future archaeology museum treats today’s internet, devices, memes and digital identities as relics from a distant age.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body data-page="index">
+<a class="skip" href="#main">Skip to the exhibit</a>
+<header class="bar">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span><b>INTERNET 2099</b><small>Museum of Early Digital Humanity</small></span></a>
+  <div class="bar-tools">
+    <span class="prog"></span>
+    <button class="chip" id="snd" type="button" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span class="t">Effects on</span></button>
+    <button class="chip" id="roomtone" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span class="t">Room tone</span></button>
+    <button class="chip menu-btn" type="button" aria-expanded="false" aria-controls="archnav">Archive <span aria-hidden="true">☰</span></button>
+  </div>
+</header>
+<nav id="archnav" class="archnav" aria-label="Museum chambers">
+<h2>Arrival</h2><ul>
+<li><a href="index.html" data-room="index" aria-current="page">Foyer</a></li>
+<li><a href="artifact.html" data-room="artifact">Terminal 0417</a></li>
+</ul>
+<h2>Communication</h2><ul>
+<li><a href="communication.html" data-room="communication">Lost Messages</a></li>
+<li><a href="language-lab.html" data-room="language-lab">The Language Lab</a></li>
+</ul>
+<h2>Identity</h2><ul>
+<li><a href="identity.html" data-room="identity">Identity: Profiles</a></li>
+</ul>
+<h2>Emotion</h2><ul>
+<li><a href="emotion.html" data-room="emotion">Emotion: Tone Decoder</a></li>
+</ul>
+<h2>Entertainment</h2><ul>
+<li><a href="theatre.html" data-room="theatre">The Short-Form Theatre</a></li>
+<li><a href="attention-machine.html" data-room="attention-machine">The Attention Machine</a></li>
+</ul>
+<h2>AI</h2><ul>
+<li><a href="ai-gallery.html" data-room="ai-gallery">The AI Gallery</a></li>
+</ul>
+<h2>Memory</h2><ul>
+<li><a href="footprints.html" data-room="footprints">Digital Footprints</a></li>
+<li><a href="human-archive.html" data-room="human-archive">The Human Archive</a></li>
+</ul>
+<h2>The Lives We Left Online</h2><ul>
+<li><a href="future-postcard.html" data-room="future-postcard">Future Postcard</a></li>
+<li><a href="lives.html" data-room="lives">The Lives We Left Online</a></li>
+</ul>
+<h2>Visitor services</h2><ul>
+<li><a href="archive-map.html" data-room="archive-map">Archive Map</a></li>
+<li><a href="curators-office.html" data-room="curators-office">Curators’ Office</a></li>
+</ul>
+</nav>
+<section class="intro" id="intro" aria-labelledby="intro-h">
+  <div class="scanline" aria-hidden="true"></div>
+  <div class="boot" id="boot" aria-hidden="true"></div>
+  <button class="chip intro-skip" id="skip" type="button">Skip the opening</button>
+  <div class="recon">
+    <p class="cat">Restricted archive · Fragment 2026-11-12</p>
+    <h2 id="intro-h">Recover the artifact</h2>
+    <p id="recon-msg">Nine scan tiles survived. Drag each one into the grid to rebuild what the archive found. You can also select a tile and press Enter.</p>
+    <div class="board" id="board" role="group" aria-label="Reconstruction grid"></div>
+    <div class="row" style="justify-content:center">
+      <button class="btn" id="auto" type="button">Reconstruct for me</button>
+      <button class="btn primary" id="enter" type="button" hidden>Enter the museum <span class="arr" aria-hidden="true">→</span></button>
+    </div>
+  </div>
+  <div class="trace" id="trace" aria-hidden="true"></div>
+</section>
+
+<main id="main">
+<section class="hall" id="hall" aria-label="The museum opens">
+  <div class="hall-stage" id="stage">
+    <div class="layer l-far" aria-hidden="true">
+      <div class="shelf" style="left:6%"></div><div class="shelf" style="left:22%;height:22%"></div>
+      <div class="shelf" style="left:66%;height:20%"></div><div class="shelf" style="left:82%"></div>
+    </div>
+    <div class="layer l-beams" aria-hidden="true"><i class="beam" style="left:18%"></i><i class="beam" style="left:47%;--d:-3s"></i><i class="beam" style="left:76%;--d:-6s"></i></div>
+    <div class="layer l-floor" aria-hidden="true"></div>
+    <canvas class="layer dust" id="dust" aria-hidden="true"></canvas>
+    <div class="layer l-mid" aria-hidden="true">
+      <div class="pillar" style="left:8%"></div><div class="pillar" style="left:30%"></div>
+      <div class="pillar" style="left:64%"></div><div class="pillar" style="left:88%"></div>
+    </div>
+    <div class="sign" id="s1">
+      <p class="cat">Est. 2071 · Level −3 · Open to all visitors</p>
+      <h1>The Museum of Early Digital Humanity</h1>
+      <p class="lede" style="margin:0 auto">Collection: 2007 to 2031, the years when people carried glowing glass rectangles everywhere, including to bed.</p>
+    </div>
+    <div class="sign off" id="s2">
+      <p class="cat">Gallery note</p>
+      <h2>Most of what survived was never meant to.</h2>
+      <p class="lede" style="margin:0 auto">Group chats. Screenshots. Unsent drafts. We study them the way you once studied pottery shards.</p>
+    </div>
+    <div class="hall-case off" id="s3">
+      <div class="v3d" id="v3d">
+        <div class="v-rot" id="vrot">
+          <div class="plinth3d" aria-hidden="true">
+            <i class="pf pf-top"></i><i class="pf pf-front"><span class="plaque">ACC. 2026.0417</span></i><i class="pf pf-back"></i><i class="pf pf-left"></i><i class="pf pf-right"></i>
+          </div>
+          <div class="glass3d" aria-hidden="true">
+            <i class="gf g-back"></i><i class="gf g-left"></i><i class="gf g-right"></i><i class="gf g-top"></i><i class="gf g-front"></i>
+          </div>
+          <div class="v-phone">
+            <div class="phone"><span class="island" aria-hidden="true"></span>
+              <div class="scr"><img src="assets/img/fragment-tall.jpg" alt="Recovered lock screen showing 21:47 and a message from Mama: did you eat?" width="600" height="1300"><span class="scr-glare" aria-hidden="true"></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="v-shadow" aria-hidden="true"></div>
+        <button class="btn latch" type="button" id="vlatch" aria-expanded="false">Release the latch</button>
+      </div>
+      <div class="label spec">
+        <p class="acc">Acc. no. 2026.0417 · Gallery 1, Case 3</p>
+        <h2>Early Personal Network Terminal, c. 2026</h2>
+        <p class="reading">“Owners carried this object at all times. Scholars believe it was consulted more often than its owner blinked.”</p>
+        <p><span class="truth s">Speculative 2099</span></p>
+        <p>You recognise it, of course. You probably have one in your hand.</p>
+        <a class="btn primary" href="artifact.html" data-after-open>Inspect Terminal 0417 <span class="arr" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="layer l-near" aria-hidden="true"><div class="plinth-fg"></div></div>
+    <p class="hint-scroll" aria-hidden="true">Scroll to walk in</p>
+  </div>
+</section>
+
+<section class="chamber" id="gallery" aria-labelledby="g-h">
+  <header class="chamber-head" data-reveal>
+    <p class="cat">Archive classification wall</p>
+    <h2 id="g-h">Open a drawer</h2>
+    <p class="lede">Seven wings, one present day. Each drawer holds a room and a different way to touch the past. The labels are our best guesses about you.</p>
+    <div class="row"><button class="btn" id="replay" type="button">Replay the opening</button><a class="btn" href="archive-map.html">See the floor plan</a></div>
+  </header>
+  <div class="wall">
+<div class="wing" data-reveal><div class="wing-title"><span class="mono">Wing I</span><h3>Communication</h3></div>
+<a class="drawer" href="communication.html" data-room="communication"><span class="no">Drawer 01</span><strong>Lost Messages</strong><em>“Citizens wrote to each other constantly, yet rarely said exactly what they meant.”</em></a>
+<a class="drawer" href="language-lab.html" data-room="language-lab"><span class="no">Drawer 02</span><strong>The Language Lab</strong><em>“A compressed dialect: whole feelings stored in three letters.”</em></a>
+</div>
+<div class="wing" data-reveal><div class="wing-title"><span class="mono">Wing II</span><h3>Identity</h3></div>
+<a class="drawer" href="identity.html" data-room="identity"><span class="no">Drawer 03</span><strong>Identity: Profiles</strong><em>“Each person kept a second, brighter self behind glass.”</em></a>
+</div>
+<div class="wing" data-reveal><div class="wing-title"><span class="mono">Wing III</span><h3>Emotion</h3></div>
+<a class="drawer" href="emotion.html" data-room="emotion"><span class="no">Drawer 04</span><strong>Emotion: Tone Decoder</strong><em>“A single full stop could end a friendship.”</em></a>
+</div>
+<div class="wing" data-reveal><div class="wing-title"><span class="mono">Wing IV</span><h3>Entertainment</h3></div>
+<a class="drawer" href="theatre.html" data-room="theatre"><span class="no">Drawer 05</span><strong>The Short-Form Theatre</strong><em>“Stories were told in seven seconds, vertically, and then told again, forever.”</em></a>
+<a class="drawer" href="attention-machine.html" data-room="attention-machine"><span class="no">Drawer 06</span><strong>The Attention Machine</strong><em>“An invisible curator decided what everyone saw. Nobody had met it.”</em></a>
+</div>
+<div class="wing" data-reveal><div class="wing-title"><span class="mono">Wing V</span><h3>AI</h3></div>
+<a class="drawer" href="ai-gallery.html" data-room="ai-gallery"><span class="no">Drawer 07</span><strong>The AI Gallery</strong><em>“Machines that spoke with great confidence, and were sometimes wrong.”</em></a>
+</div>
+<div class="wing" data-reveal><div class="wing-title"><span class="mono">Wing VI</span><h3>Memory</h3></div>
+<a class="drawer" href="footprints.html" data-room="footprints"><span class="no">Drawer 08</span><strong>Digital Footprints</strong><em>“Every copy was a little less true than the one before.”</em></a>
+<a class="drawer" href="human-archive.html" data-room="human-archive"><span class="no">Drawer 09</span><strong>The Human Archive</strong><em>“Five private notebooks, lent to the archive with permission.”</em></a>
+</div>
+<div class="wing" data-reveal><div class="wing-title"><span class="mono">Wing VII</span><h3>The Lives We Left Online</h3></div>
+<a class="drawer" href="future-postcard.html" data-room="future-postcard"><span class="no">Drawer 10</span><strong>Future Postcard</strong><em>“Leave a message for us. We will misread it lovingly.”</em></a>
+<a class="drawer" href="lives.html" data-room="lives"><span class="no">Drawer 11</span><strong>The Lives We Left Online</strong><em>“What the archive cannot hold.”</em></a>
+</div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="mono">Three levels of truth in this museum</p>
+      <div class="legend"><span class="truth v">Verified history</span><span class="truth r">Reconstructed exhibit</span><span class="truth s">Speculative 2099</span></div>
+      <p>Every image, sound and film in this museum is original. Nothing you write here leaves your device.</p>
+    </div>
+    <nav class="walk" aria-label="Walk to the next room"><a class="btn primary" href="artifact.html">Next: Terminal 0417 <span class="arr" aria-hidden="true">→</span></a></nav>
+  </div>
+</footer>
+<div class="seam" aria-hidden="true"></div>
+<audio id="hum" src="assets/audio/hum.mp3" loop preload="none"></audio>
+<script src="js/core.js?v=9"></script>
+<script src="js/pages/index.js?v=9"></script>
+</body>
+</html>

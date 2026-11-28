@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Language Lab · Internet 2099</title>
+<meta name="description" content="A compressed dialect: whole feelings stored in three letters.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body data-page="language-lab">
+<a class="skip" href="#main">Skip to the exhibit</a>
+<header class="bar">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span><b>INTERNET 2099</b><small>Museum of Early Digital Humanity</small></span></a>
+  <div class="bar-tools">
+    <span class="prog"></span>
+    <button class="chip" id="snd" type="button" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span class="t">Effects on</span></button>
+    <button class="chip" id="roomtone" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span class="t">Room tone</span></button>
+    <button class="chip menu-btn" type="button" aria-expanded="false" aria-controls="archnav">Archive <span aria-hidden="true">☰</span></button>
+  </div>
+</header>
+<nav id="archnav" class="archnav" aria-label="Museum chambers">
+<h2>Arrival</h2><ul>
+<li><a href="index.html" data-room="index">Foyer</a></li>
+<li><a href="artifact.html" data-room="artifact">Terminal 0417</a></li>
+</ul>
+<h2>Communication</h2><ul>
+<li><a href="communication.html" data-room="communication">Lost Messages</a></li>
+<li><a href="language-lab.html" data-room="language-lab" aria-current="page">The Language Lab</a></li>
+</ul>
+<h2>Identity</h2><ul>
+<li><a href="identity.html" data-room="identity">Identity: Profiles</a></li>
+</ul>
+<h2>Emotion</h2><ul>
+<li><a href="emotion.html" data-room="emotion">Emotion: Tone Decoder</a></li>
+</ul>
+<h2>Entertainment</h2><ul>
+<li><a href="theatre.html" data-room="theatre">The Short-Form Theatre</a></li>
+<li><a href="attention-machine.html" data-room="attention-machine">The Attention Machine</a></li>
+</ul>
+<h2>AI</h2><ul>
+<li><a href="ai-gallery.html" data-room="ai-gallery">The AI Gallery</a></li>
+</ul>
+<h2>Memory</h2><ul>
+<li><a href="footprints.html" data-room="footprints">Digital Footprints</a></li>
+<li><a href="human-archive.html" data-room="human-archive">The Human Archive</a></li>
+</ul>
+<h2>The Lives We Left Online</h2><ul>
+<li><a href="future-postcard.html" data-room="future-postcard">Future Postcard</a></li>
+<li><a href="lives.html" data-room="lives">The Lives We Left Online</a></li>
+</ul>
+<h2>Visitor services</h2><ul>
+<li><a href="archive-map.html" data-room="archive-map">Archive Map</a></li>
+<li><a href="curators-office.html" data-room="curators-office">Curators’ Office</a></li>
+</ul>
+</nav>
+<main id="main" class="chamber">
+  <header class="chamber-head">
+    <p class="cat">Wing I · Communication · Gallery 03</p>
+    <h1>The Language Lab</h1>
+    <p class="lede">Each jar holds a word from an early digital dialect, sealed exactly as it was found. Open one and watch its letters reassemble into meaning. Then compare how the same word was used in different eras.</p>
+  </header>
+  <div class="jars" id="jars" role="group" aria-label="Specimen jars"></div>
+  <section class="plate" aria-live="polite">
+    <div>
+      <p class="mono" id="spec-no">Choose a specimen jar</p>
+      <div class="expand" id="expand"><span class="w"><b>?</b></span></div>
+      <p id="gloss" style="color:var(--mute);margin-top:1rem"></p>
+    </div>
+  </section>
+  <div class="exhibit" style="margin-top:2rem">
+    <div>
+      <div class="era" role="group" aria-label="Era">
+        <button type="button" id="e0" aria-pressed="true">Earlier use</button>
+        <button type="button" id="e1" aria-pressed="false">2020s use</button>
+      </div>
+      <p class="mono" id="era-yr"></p>
+      <div class="convo" id="convo"></div>
+    </div>
+    <div class="stack">
+      <div class="label spec"><p class="acc">Museum interpretation</p><p class="reading" id="mis">—</p><span class="truth s">Speculative 2099</span></div>
+      <div class="label"><p class="acc">What it meant</p><p id="meaning">Meanings vary by era, place and person. This lab shows common uses, not one official definition.</p><span class="truth v">Verified history</span></div>
+    </div>
+  </div>
+  <div class="sources">
+    <p class="mono">Sources</p>
+    <ul>
+      <li><a href="https://www.dictionary.com/browse/brb" target="_blank" rel="noopener">Dictionary.com: BRB</a></li>
+      <li><a href="https://www.merriam-webster.com/dictionary/FOMO" target="_blank" rel="noopener">Merriam-Webster: FOMO</a></li>
+      <li><a href="https://unicode.org/emoji/charts/full-emoji-list.html" target="_blank" rel="noopener">Unicode Consortium: full emoji list (official names)</a></li>
+      <li><a href="https://emojipedia.org/skull" target="_blank" rel="noopener">Emojipedia: Skull</a></li>
+    </ul>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="mono">Three levels of truth in this museum</p>
+      <div class="legend"><span class="truth v">Verified history</span><span class="truth r">Reconstructed exhibit</span><span class="truth s">Speculative 2099</span></div>
+      <p>Every image, sound and film in this museum is original. Nothing you write here leaves your device.</p>
+    </div>
+    <nav class="walk" aria-label="Walk to the next room"><a class="btn" href="communication.html"><span aria-hidden="true">←</span> Lost Messages</a><a class="btn primary" href="identity.html">Next: Identity: Profiles <span class="arr" aria-hidden="true">→</span></a></nav>
+  </div>
+</footer>
+<div class="seam" aria-hidden="true"></div>
+<audio id="hum" src="assets/audio/hum.mp3" loop preload="none"></audio>
+<script src="js/core.js?v=9"></script>
+<script src="js/pages/language-lab.js?v=9"></script>
+</body>
+</html>

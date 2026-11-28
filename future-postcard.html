@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Future Postcard · Internet 2099</title>
+<meta name="description" content="Leave a message for us. We will misread it lovingly.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body data-page="future-postcard">
+<a class="skip" href="#main">Skip to the exhibit</a>
+<header class="bar">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span><b>INTERNET 2099</b><small>Museum of Early Digital Humanity</small></span></a>
+  <div class="bar-tools">
+    <span class="prog"></span>
+    <button class="chip" id="snd" type="button" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span class="t">Effects on</span></button>
+    <button class="chip" id="roomtone" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span class="t">Room tone</span></button>
+    <button class="chip menu-btn" type="button" aria-expanded="false" aria-controls="archnav">Archive <span aria-hidden="true">☰</span></button>
+  </div>
+</header>
+<nav id="archnav" class="archnav" aria-label="Museum chambers">
+<h2>Arrival</h2><ul>
+<li><a href="index.html" data-room="index">Foyer</a></li>
+<li><a href="artifact.html" data-room="artifact">Terminal 0417</a></li>
+</ul>
+<h2>Communication</h2><ul>
+<li><a href="communication.html" data-room="communication">Lost Messages</a></li>
+<li><a href="language-lab.html" data-room="language-lab">The Language Lab</a></li>
+</ul>
+<h2>Identity</h2><ul>
+<li><a href="identity.html" data-room="identity">Identity: Profiles</a></li>
+</ul>
+<h2>Emotion</h2><ul>
+<li><a href="emotion.html" data-room="emotion">Emotion: Tone Decoder</a></li>
+</ul>
+<h2>Entertainment</h2><ul>
+<li><a href="theatre.html" data-room="theatre">The Short-Form Theatre</a></li>
+<li><a href="attention-machine.html" data-room="attention-machine">The Attention Machine</a></li>
+</ul>
+<h2>AI</h2><ul>
+<li><a href="ai-gallery.html" data-room="ai-gallery">The AI Gallery</a></li>
+</ul>
+<h2>Memory</h2><ul>
+<li><a href="footprints.html" data-room="footprints">Digital Footprints</a></li>
+<li><a href="human-archive.html" data-room="human-archive">The Human Archive</a></li>
+</ul>
+<h2>The Lives We Left Online</h2><ul>
+<li><a href="future-postcard.html" data-room="future-postcard" aria-current="page">Future Postcard</a></li>
+<li><a href="lives.html" data-room="lives">The Lives We Left Online</a></li>
+</ul>
+<h2>Visitor services</h2><ul>
+<li><a href="archive-map.html" data-room="archive-map">Archive Map</a></li>
+<li><a href="curators-office.html" data-room="curators-office">Curators’ Office</a></li>
+</ul>
+</nav>
+<main id="main" class="chamber">
+  <header class="chamber-head">
+    <p class="cat">Wing VII · The Lives We Left Online · Gallery 11</p>
+    <h1>Future Postcard</h1>
+    <p class="lede">Write a short message to someone in 2099. The museum will turn it into an exhibit label, with a curator’s (probably wrong) interpretation, that you can keep as an image.</p>
+  </header>
+  <div class="pc">
+    <form id="pcf" novalidate aria-describedby="pc-priv">
+      <div class="field">
+        <label for="sig">Sign as <span class="hint">(optional, letters and spaces, up to 24)</span></label>
+        <input id="sig" name="sig" type="text" maxlength="24" autocomplete="off" aria-describedby="sig-e">
+        <span class="err" id="sig-e"></span>
+      </div>
+      <div class="field">
+        <label for="msg">Your message to 2099 <span class="hint">(required)</span></label>
+        <textarea id="msg" name="msg" maxlength="200" required aria-describedby="msg-e msg-c"></textarea>
+        <div class="count" id="msg-c">0 / 200 · at least 10 characters</div>
+        <span class="err" id="msg-e"></span>
+      </div>
+      <div class="field">
+        <label for="kind">What kind of artifact is it?</label>
+        <select id="kind" name="kind" required aria-describedby="kind-e">
+          <option value="">Choose one…</option>
+          <option value="message">A message to a friend</option>
+          <option value="habit">A daily habit</option>
+          <option value="word">A word we use</option>
+          <option value="photo">A photo I kept</option>
+        </select>
+        <span class="err" id="kind-e"></span>
+      </div>
+      <div class="field">
+        <label for="yr">Seal until the year</label>
+        <input id="yr" name="yr" type="number" min="2030" max="2099" step="1" value="2099" required aria-describedby="yr-e">
+        <span class="err" id="yr-e"></span>
+      </div>
+      <label class="check"><input type="checkbox" id="ok" required aria-describedby="ok-e"> I understand this postcard stays on this device and is never uploaded anywhere.</label>
+      <span class="err" id="ok-e"></span>
+      <div class="row" style="margin-top:1rem">
+        <button class="btn primary" type="submit">Seal the postcard</button>
+        <button class="btn" type="reset">Clear</button>
+      </div>
+      <p class="privacy" id="pc-priv"><span aria-hidden="true">🔒</span> Please don’t include phone numbers, email addresses or links. The form will ask you to remove them.</p>
+    </form>
+    <div>
+      <canvas id="card" width="900" height="600" role="img" aria-label="Your postcard as an exhibit label will appear here"></canvas>
+      <p id="pc-status" aria-live="polite" style="margin-top:1rem;color:var(--mute)">Your exhibit label will appear here.</p>
+      <div class="row">
+        <a class="btn" id="dl" download="internet2099-postcard.png" hidden>Download keepsake image</a>
+        <button class="btn" id="del" type="button" hidden>Delete my postcard</button>
+        <a class="btn" href="lives.html" id="tolives" hidden>See it among the stars →</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="mono">Three levels of truth in this museum</p>
+      <div class="legend"><span class="truth v">Verified history</span><span class="truth r">Reconstructed exhibit</span><span class="truth s">Speculative 2099</span></div>
+      <p>Every image, sound and film in this museum is original. Nothing you write here leaves your device.</p>
+    </div>
+    <nav class="walk" aria-label="Walk to the next room"><a class="btn" href="human-archive.html"><span aria-hidden="true">←</span> The Human Archive</a><a class="btn primary" href="lives.html">Next: The Lives We Left Online <span class="arr" aria-hidden="true">→</span></a></nav>
+  </div>
+</footer>
+<div class="seam" aria-hidden="true"></div>
+<audio id="hum" src="assets/audio/hum.mp3" loop preload="none"></audio>
+<script src="js/core.js?v=9"></script>
+<script src="js/pages/future-postcard.js?v=9"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emotion: Tone Decoder · Internet 2099</title>
+<meta name="description" content="A single full stop could end a friendship.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body data-page="emotion">
+<a class="skip" href="#main">Skip to the exhibit</a>
+<header class="bar">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span><b>INTERNET 2099</b><small>Museum of Early Digital Humanity</small></span></a>
+  <div class="bar-tools">
+    <span class="prog"></span>
+    <button class="chip" id="snd" type="button" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span class="t">Effects on</span></button>
+    <button class="chip" id="roomtone" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span class="t">Room tone</span></button>
+    <button class="chip menu-btn" type="button" aria-expanded="false" aria-controls="archnav">Archive <span aria-hidden="true">☰</span></button>
+  </div>
+</header>
+<nav id="archnav" class="archnav" aria-label="Museum chambers">
+<h2>Arrival</h2><ul>
+<li><a href="index.html" data-room="index">Foyer</a></li>
+<li><a href="artifact.html" data-room="artifact">Terminal 0417</a></li>
+</ul>
+<h2>Communication</h2><ul>
+<li><a href="communication.html" data-room="communication">Lost Messages</a></li>
+<li><a href="language-lab.html" data-room="language-lab">The Language Lab</a></li>
+</ul>
+<h2>Identity</h2><ul>
+<li><a href="identity.html" data-room="identity">Identity: Profiles</a></li>
+</ul>
+<h2>Emotion</h2><ul>
+<li><a href="emotion.html" data-room="emotion" aria-current="page">Emotion: Tone Decoder</a></li>
+</ul>
+<h2>Entertainment</h2><ul>
+<li><a href="theatre.html" data-room="theatre">The Short-Form Theatre</a></li>
+<li><a href="attention-machine.html" data-room="attention-machine">The Attention Machine</a></li>
+</ul>
+<h2>AI</h2><ul>
+<li><a href="ai-gallery.html" data-room="ai-gallery">The AI Gallery</a></li>
+</ul>
+<h2>Memory</h2><ul>
+<li><a href="footprints.html" data-room="footprints">Digital Footprints</a></li>
+<li><a href="human-archive.html" data-room="human-archive">The Human Archive</a></li>
+</ul>
+<h2>The Lives We Left Online</h2><ul>
+<li><a href="future-postcard.html" data-room="future-postcard">Future Postcard</a></li>
+<li><a href="lives.html" data-room="lives">The Lives We Left Online</a></li>
+</ul>
+<h2>Visitor services</h2><ul>
+<li><a href="archive-map.html" data-room="archive-map">Archive Map</a></li>
+<li><a href="curators-office.html" data-room="curators-office">Curators’ Office</a></li>
+</ul>
+</nav>
+<main id="main" class="chamber">
+  <header class="chamber-head">
+    <p class="cat">Wing III · Emotion · Gallery 05</p>
+    <h1>Emotion: Tone Decoder</h1>
+    <p class="lede">Same word, different marks. Turn the dial to change one tiny reply, then choose who sent it. Without a voice or a face, punctuation carried the feeling.</p>
+  </header>
+  <div class="dialbox">
+    <div>
+      <div class="dial" id="dial" role="slider" tabindex="0" aria-label="Tone dial" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1" aria-valuetext="ok">
+        <div class="tick" id="ticks" aria-hidden="true"></div>
+        <div class="knob"></div>
+      </div>
+      <p class="mono" style="text-align:center;margin-top:1rem">Drag the dial, or use the arrow keys</p>
+    </div>
+    <div>
+      <p class="mono">Reply received</p>
+      <p class="bigbub" id="bub" aria-live="polite">ok</p>
+      <div class="meter" aria-hidden="true"><i id="mt"></i></div>
+      <div class="meter-l" aria-hidden="true"><span>cool</span><span>neutral</span><span>warm</span></div>
+      <p id="tone" style="margin-top:1rem;font-size:1.1rem"></p>
+      <div class="sender" role="group" aria-label="Who sent it">
+        <button class="chip" type="button" data-s="friend" aria-pressed="true">From a close friend</button>
+        <button class="chip" type="button" data-s="boss" aria-pressed="false">From your manager</button>
+        <button class="chip" type="button" data-s="parent" aria-pressed="false">From a parent</button>
+      </div>
+      <p id="snote" style="color:var(--mute)"></p>
+      <div class="label spec" style="margin-top:1.4rem">
+        <p class="acc">Curator’s reading</p>
+        <p class="reading" id="ec"></p>
+        <span class="truth s">Speculative 2099</span>
+      </div>
+    </div>
+  </div>
+  <div class="label" style="margin-top:2.5rem;max-width:760px">
+    <p class="acc">Why this happened</p>
+    <p>In text, people lose tone of voice, facial expression and timing. Writers of the 2010s and 2020s used punctuation, capital letters, repeated letters and emoji to put some of that back. The same marks could be read very differently by different people, so treat these readings as common possibilities, not rules.</p>
+    <span class="truth v">Verified history</span>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="mono">Three levels of truth in this museum</p>
+      <div class="legend"><span class="truth v">Verified history</span><span class="truth r">Reconstructed exhibit</span><span class="truth s">Speculative 2099</span></div>
+      <p>Every image, sound and film in this museum is original. Nothing you write here leaves your device.</p>
+    </div>
+    <nav class="walk" aria-label="Walk to the next room"><a class="btn" href="identity.html"><span aria-hidden="true">←</span> Identity: Profiles</a><a class="btn primary" href="theatre.html">Next: The Short-Form Theatre <span class="arr" aria-hidden="true">→</span></a></nav>
+  </div>
+</footer>
+<div class="seam" aria-hidden="true"></div>
+<audio id="hum" src="assets/audio/hum.mp3" loop preload="none"></audio>
+<script src="js/core.js?v=9"></script>
+<script src="js/pages/emotion.js?v=9"></script>
+</body>
+</html>

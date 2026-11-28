@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Footprints · Internet 2099</title>
+<meta name="description" content="Every copy was a little less true than the one before.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body data-page="footprints">
+<a class="skip" href="#main">Skip to the exhibit</a>
+<header class="bar">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span><b>INTERNET 2099</b><small>Museum of Early Digital Humanity</small></span></a>
+  <div class="bar-tools">
+    <span class="prog"></span>
+    <button class="chip" id="snd" type="button" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span class="t">Effects on</span></button>
+    <button class="chip" id="roomtone" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span class="t">Room tone</span></button>
+    <button class="chip menu-btn" type="button" aria-expanded="false" aria-controls="archnav">Archive <span aria-hidden="true">☰</span></button>
+  </div>
+</header>
+<nav id="archnav" class="archnav" aria-label="Museum chambers">
+<h2>Arrival</h2><ul>
+<li><a href="index.html" data-room="index">Foyer</a></li>
+<li><a href="artifact.html" data-room="artifact">Terminal 0417</a></li>
+</ul>
+<h2>Communication</h2><ul>
+<li><a href="communication.html" data-room="communication">Lost Messages</a></li>
+<li><a href="language-lab.html" data-room="language-lab">The Language Lab</a></li>
+</ul>
+<h2>Identity</h2><ul>
+<li><a href="identity.html" data-room="identity">Identity: Profiles</a></li>
+</ul>
+<h2>Emotion</h2><ul>
+<li><a href="emotion.html" data-room="emotion">Emotion: Tone Decoder</a></li>
+</ul>
+<h2>Entertainment</h2><ul>
+<li><a href="theatre.html" data-room="theatre">The Short-Form Theatre</a></li>
+<li><a href="attention-machine.html" data-room="attention-machine">The Attention Machine</a></li>
+</ul>
+<h2>AI</h2><ul>
+<li><a href="ai-gallery.html" data-room="ai-gallery">The AI Gallery</a></li>
+</ul>
+<h2>Memory</h2><ul>
+<li><a href="footprints.html" data-room="footprints" aria-current="page">Digital Footprints</a></li>
+<li><a href="human-archive.html" data-room="human-archive">The Human Archive</a></li>
+</ul>
+<h2>The Lives We Left Online</h2><ul>
+<li><a href="future-postcard.html" data-room="future-postcard">Future Postcard</a></li>
+<li><a href="lives.html" data-room="lives">The Lives We Left Online</a></li>
+</ul>
+<h2>Visitor services</h2><ul>
+<li><a href="archive-map.html" data-room="archive-map">Archive Map</a></li>
+<li><a href="curators-office.html" data-room="curators-office">Curators’ Office</a></li>
+</ul>
+</nav>
+<main id="main" class="chamber">
+  <header class="chamber-head">
+    <p class="cat">Wing VI · Memory · Gallery 09</p>
+    <h1>Digital Footprints</h1>
+    <p class="lede">Each time an image is saved, compressed, screenshotted and shared again, a little detail is lost. Drag the slider to share this picture again and again. The compression here is real: your browser re-encodes it at every step.</p>
+  </header>
+  <div class="fp">
+    <div>
+      <canvas id="mc" width="640" height="400" role="img" aria-label="A harbour scene at sunset that degrades each time it is shared"></canvas>
+      <label for="ms" class="mono" style="display:block;margin-top:1.2rem">Times shared</label>
+      <input type="range" id="ms" min="0" max="12" step="1" value="0" aria-describedby="mn">
+      <div class="readout">
+        <div><b id="r1">0</b><span>generation</span></div>
+        <div><b id="r2">–</b><span>file size (JPEG)</span></div>
+        <div><b id="r3">original</b><span>what happened</span></div>
+      </div>
+      <p id="mn" aria-live="polite" style="margin-top:1rem"></p>
+    </div>
+    <div class="stack">
+      <div class="label">
+        <p class="acc">Generation loss</p>
+        <p>Formats such as JPEG save space by throwing away detail the eye is less likely to notice. Saving a JPEG again throws away a little more. Screenshots, crops and stickers added by each person who reposts change the image further.</p>
+        <span class="truth v">Verified history</span>
+      </div>
+      <div class="label spec">
+        <p class="acc">Curator’s reading</p>
+        <p class="reading" id="fpc">“The archive holds this harbour in 4,000 versions. We do not know which is the original. We are not sure the original matters.”</p>
+        <span class="truth s">Speculative 2099</span>
+      </div>
+    </div>
+  </div>
+
+  <section style="margin-top:4rem" aria-labelledby="dig-h">
+    <p class="cat">Excavation · after deletion</p>
+    <h2 id="dig-h">Dig below a deleted post</h2>
+    <p class="lede">The post is gone from the profile. Dig to see what <em>might</em> remain. Nothing here is guaranteed: it depends on the service, the settings and other people.</p>
+    <div class="strata" id="strata">
+      <div class="stratum"><span class="depth">SURFACE · 0 cm</span><div><h3>The post was deleted</h3><p>The profile shows nothing. To most visitors, it never existed.</p></div></div>
+      <div class="stratum hidden"><span class="depth">−20 cm</span><div><h3>A screenshot in a friend’s camera roll</h3><p>A screenshot copies whatever was on screen at that moment. Deleting the original does not delete other people’s copies.</p></div></div>
+      <div class="stratum hidden"><span class="depth">−45 cm</span><div><h3>A forwarded copy in a group chat</h3><p>Forwarded once, then again. Each copy lives on someone else’s device, outside the author’s control.</p></div></div>
+      <div class="stratum hidden"><span class="depth">−80 cm</span><div><h3>An archived web page, maybe</h3><p>Some public web pages were saved by web archives such as the Wayback Machine. Many were not. Private posts usually were not.</p></div></div>
+      <div class="stratum hidden"><span class="depth">−120 cm</span><div><h3>Nothing</h3><p>Many things really are gone. The archive will never know they existed, and that is also a kind of privacy.</p></div></div>
+    </div>
+    <div class="row" style="margin-top:1rem"><button class="btn primary" id="dig" type="button">Dig deeper</button><button class="btn" id="fill" type="button">Fill the trench</button></div>
+  </section>
+
+  <div class="sources">
+    <p class="mono">Sources</p>
+    <ul>
+      <li><a href="https://en.wikipedia.org/wiki/Generation_loss" target="_blank" rel="noopener">Wikipedia: Generation loss</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/JPEG" target="_blank" rel="noopener">Wikipedia: JPEG (lossy compression)</a></li>
+      <li><a href="https://web.archive.org/" target="_blank" rel="noopener">Internet Archive: Wayback Machine</a></li>
+    </ul>
+    <p>This exhibit shows one kind of loss only. It does not describe what any specific platform keeps.</p>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="mono">Three levels of truth in this museum</p>
+      <div class="legend"><span class="truth v">Verified history</span><span class="truth r">Reconstructed exhibit</span><span class="truth s">Speculative 2099</span></div>
+      <p>Every image, sound and film in this museum is original. Nothing you write here leaves your device.</p>
+    </div>
+    <nav class="walk" aria-label="Walk to the next room"><a class="btn" href="ai-gallery.html"><span aria-hidden="true">←</span> The AI Gallery</a><a class="btn primary" href="human-archive.html">Next: The Human Archive <span class="arr" aria-hidden="true">→</span></a></nav>
+  </div>
+</footer>
+<div class="seam" aria-hidden="true"></div>
+<audio id="hum" src="assets/audio/hum.mp3" loop preload="none"></audio>
+<script src="js/core.js?v=9"></script>
+<script src="js/pages/footprints.js?v=9"></script>
+</body>
+</html>

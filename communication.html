@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lost Messages · Internet 2099</title>
+<meta name="description" content="Citizens wrote to each other constantly, yet rarely said exactly what they meant.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body data-page="communication">
+<a class="skip" href="#main">Skip to the exhibit</a>
+<header class="bar">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span><b>INTERNET 2099</b><small>Museum of Early Digital Humanity</small></span></a>
+  <div class="bar-tools">
+    <span class="prog"></span>
+    <button class="chip" id="snd" type="button" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span class="t">Effects on</span></button>
+    <button class="chip" id="roomtone" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span class="t">Room tone</span></button>
+    <button class="chip menu-btn" type="button" aria-expanded="false" aria-controls="archnav">Archive <span aria-hidden="true">☰</span></button>
+  </div>
+</header>
+<nav id="archnav" class="archnav" aria-label="Museum chambers">
+<h2>Arrival</h2><ul>
+<li><a href="index.html" data-room="index">Foyer</a></li>
+<li><a href="artifact.html" data-room="artifact">Terminal 0417</a></li>
+</ul>
+<h2>Communication</h2><ul>
+<li><a href="communication.html" data-room="communication" aria-current="page">Lost Messages</a></li>
+<li><a href="language-lab.html" data-room="language-lab">The Language Lab</a></li>
+</ul>
+<h2>Identity</h2><ul>
+<li><a href="identity.html" data-room="identity">Identity: Profiles</a></li>
+</ul>
+<h2>Emotion</h2><ul>
+<li><a href="emotion.html" data-room="emotion">Emotion: Tone Decoder</a></li>
+</ul>
+<h2>Entertainment</h2><ul>
+<li><a href="theatre.html" data-room="theatre">The Short-Form Theatre</a></li>
+<li><a href="attention-machine.html" data-room="attention-machine">The Attention Machine</a></li>
+</ul>
+<h2>AI</h2><ul>
+<li><a href="ai-gallery.html" data-room="ai-gallery">The AI Gallery</a></li>
+</ul>
+<h2>Memory</h2><ul>
+<li><a href="footprints.html" data-room="footprints">Digital Footprints</a></li>
+<li><a href="human-archive.html" data-room="human-archive">The Human Archive</a></li>
+</ul>
+<h2>The Lives We Left Online</h2><ul>
+<li><a href="future-postcard.html" data-room="future-postcard">Future Postcard</a></li>
+<li><a href="lives.html" data-room="lives">The Lives We Left Online</a></li>
+</ul>
+<h2>Visitor services</h2><ul>
+<li><a href="archive-map.html" data-room="archive-map">Archive Map</a></li>
+<li><a href="curators-office.html" data-room="curators-office">Curators’ Office</a></li>
+</ul>
+</nav>
+<main id="main" class="chamber">
+  <header class="chamber-head">
+    <p class="cat">Wing I · Communication · Gallery 02</p>
+    <h1>Lost Messages</h1>
+    <p class="lede">A recovered terminal still holds four conversations. Open one, then compare what was really said with the museum’s official summary. Switch on the history lens to see the context the archive missed.</p>
+  </header>
+  <div class="msg-wrap">
+    <div class="handset" id="handset">
+      <div class="lens" id="lens" aria-hidden="true"></div>
+      <div class="screen" style="height:620px">
+        <span class="island" aria-hidden="true"></span>
+        <div class="sb" aria-hidden="true"><span>21:47</span><span>▮▮▮ 41%</span></div>
+        <div class="view on" id="v-list" style="padding-top:46px">
+          <p style="font-weight:700;font-size:20px;margin:0 6px 8px">Chats</p>
+          <ul class="threads" id="threads"></ul>
+        </div>
+        <div class="view" id="v-chat" style="padding-top:46px;overflow:auto">
+          <div class="apphead"><button type="button" id="back">‹ Chats</button><b id="chat-name"></b></div>
+          <div class="chat" id="chat"></div>
+        </div>
+      </div>
+    </div>
+    <div class="stack">
+      <label class="switch"><input type="checkbox" id="lens-sw"> History lens (show context notes)</label>
+      <div class="compare">
+        <div class="label spec summary-card">
+          <p class="acc">Official archive summary</p>
+          <h2 id="sum-t">Select a conversation</h2>
+          <p class="reading" id="sum">Open a thread on the recovered terminal. The museum’s interpretation will appear here.</p>
+          <span class="truth s">Speculative 2099</span>
+        </div>
+        <div class="label summary-card">
+          <p class="acc">What was really happening</p>
+          <h2 id="real-t">Context</h2>
+          <p id="real">Everyday messages rarely explain themselves. The people inside them already knew what they meant.</p>
+          <span class="truth v">Verified history</span>
+        </div>
+      </div>
+      <div class="label" style="border-left-color:var(--line2)">
+        <p class="acc">Curator’s note</p>
+        <p>All four conversations are fictional, written for this exhibit in the style of real 2020s chats. Names and numbers are invented.</p>
+        <span class="truth r">Reconstructed exhibit</span>
+      </div>
+    </div>
+  </div>
+  <audio id="vn-audio" src="assets/audio/voicenote.mp3" preload="none"></audio>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="mono">Three levels of truth in this museum</p>
+      <div class="legend"><span class="truth v">Verified history</span><span class="truth r">Reconstructed exhibit</span><span class="truth s">Speculative 2099</span></div>
+      <p>Every image, sound and film in this museum is original. Nothing you write here leaves your device.</p>
+    </div>
+    <nav class="walk" aria-label="Walk to the next room"><a class="btn" href="artifact.html"><span aria-hidden="true">←</span> Terminal 0417</a><a class="btn primary" href="language-lab.html">Next: The Language Lab <span class="arr" aria-hidden="true">→</span></a></nav>
+  </div>
+</footer>
+<div class="seam" aria-hidden="true"></div>
+<audio id="hum" src="assets/audio/hum.mp3" loop preload="none"></audio>
+<script src="js/core.js?v=9"></script>
+<script src="js/pages/communication.js?v=9"></script>
+</body>
+</html>

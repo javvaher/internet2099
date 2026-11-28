@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Human Archive · Internet 2099</title>
+<meta name="description" content="Five private notebooks, lent to the archive with permission.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body data-page="human-archive">
+<a class="skip" href="#main">Skip to the exhibit</a>
+<header class="bar">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span><b>INTERNET 2099</b><small>Museum of Early Digital Humanity</small></span></a>
+  <div class="bar-tools">
+    <span class="prog"></span>
+    <button class="chip" id="snd" type="button" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span class="t">Effects on</span></button>
+    <button class="chip" id="roomtone" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span class="t">Room tone</span></button>
+    <button class="chip menu-btn" type="button" aria-expanded="false" aria-controls="archnav">Archive <span aria-hidden="true">☰</span></button>
+  </div>
+</header>
+<nav id="archnav" class="archnav" aria-label="Museum chambers">
+<h2>Arrival</h2><ul>
+<li><a href="index.html" data-room="index">Foyer</a></li>
+<li><a href="artifact.html" data-room="artifact">Terminal 0417</a></li>
+</ul>
+<h2>Communication</h2><ul>
+<li><a href="communication.html" data-room="communication">Lost Messages</a></li>
+<li><a href="language-lab.html" data-room="language-lab">The Language Lab</a></li>
+</ul>
+<h2>Identity</h2><ul>
+<li><a href="identity.html" data-room="identity">Identity: Profiles</a></li>
+</ul>
+<h2>Emotion</h2><ul>
+<li><a href="emotion.html" data-room="emotion">Emotion: Tone Decoder</a></li>
+</ul>
+<h2>Entertainment</h2><ul>
+<li><a href="theatre.html" data-room="theatre">The Short-Form Theatre</a></li>
+<li><a href="attention-machine.html" data-room="attention-machine">The Attention Machine</a></li>
+</ul>
+<h2>AI</h2><ul>
+<li><a href="ai-gallery.html" data-room="ai-gallery">The AI Gallery</a></li>
+</ul>
+<h2>Memory</h2><ul>
+<li><a href="footprints.html" data-room="footprints">Digital Footprints</a></li>
+<li><a href="human-archive.html" data-room="human-archive" aria-current="page">The Human Archive</a></li>
+</ul>
+<h2>The Lives We Left Online</h2><ul>
+<li><a href="future-postcard.html" data-room="future-postcard">Future Postcard</a></li>
+<li><a href="lives.html" data-room="lives">The Lives We Left Online</a></li>
+</ul>
+<h2>Visitor services</h2><ul>
+<li><a href="archive-map.html" data-room="archive-map">Archive Map</a></li>
+<li><a href="curators-office.html" data-room="curators-office">Curators’ Office</a></li>
+</ul>
+</nav>
+<main id="main" class="chamber">
+  <header class="chamber-head">
+    <p class="cat">Wing VI · Memory · Gallery 10</p>
+    <h1>The Human Archive</h1>
+    <p class="lede">Grand archives keep laws, inventions and headlines. This shelf keeps five small notebooks. Pull one out to read it.</p>
+  </header>
+  <p class="notice" role="note">Prototype note: these five stories are fictional placeholders written for the exhibit. Each team member can replace one with their own story, or a fictionalised one, once they approve what is published.</p>
+  <div style="margin-top:2.5rem">
+    <div class="shelf-row" id="shelf" role="group" aria-label="Five notebooks"></div>
+  </div>
+  <div class="desk" id="desk">
+    <p class="desk-hint" id="hint">Choose a notebook from the shelf.</p>
+    <div class="bk-stage" id="bkstage">
+      <div class="bk-wrap">
+        <div class="bk closed away" id="bk">
+          <div class="page pl" id="pL"></div>
+          <div class="page pr" id="pR"></div>
+          <div class="leaf" id="leaf" aria-hidden="true"><div class="lf lf-front"></div><div class="lf lf-back"></div></div>
+          <div class="cover" id="cover" aria-hidden="true">
+            <div class="cv cv-front"><span class="cv-title" id="ctitle"></span><span class="cv-sub">Human Archive · Notebook</span></div>
+            <div class="cv cv-back"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="vh" id="read" aria-live="polite"></p>
+    <div class="row" style="justify-content:center;margin-top:1.4rem">
+      <button class="btn" id="pv" type="button" disabled>← Previous page</button>
+      <button class="btn primary" id="nv" type="button" disabled>Turn the page →</button>
+      <button class="btn" id="cl" type="button" disabled>Close the notebook</button>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="mono">Three levels of truth in this museum</p>
+      <div class="legend"><span class="truth v">Verified history</span><span class="truth r">Reconstructed exhibit</span><span class="truth s">Speculative 2099</span></div>
+      <p>Every image, sound and film in this museum is original. Nothing you write here leaves your device.</p>
+    </div>
+    <nav class="walk" aria-label="Walk to the next room"><a class="btn" href="footprints.html"><span aria-hidden="true">←</span> Digital Footprints</a><a class="btn primary" href="future-postcard.html">Next: Future Postcard <span class="arr" aria-hidden="true">→</span></a></nav>
+  </div>
+</footer>
+<div class="seam" aria-hidden="true"></div>
+<audio id="hum" src="assets/audio/hum.mp3" loop preload="none"></audio>
+<script src="js/core.js?v=9"></script>
+<script src="js/pages/human-archive.js?v=9"></script>
+</body>
+</html>

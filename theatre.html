@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Short-Form Theatre · Internet 2099</title>
+<meta name="description" content="Stories were told in seven seconds, vertically, and then told again, forever.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body data-page="theatre">
+<a class="skip" href="#main">Skip to the exhibit</a>
+<header class="bar">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span><b>INTERNET 2099</b><small>Museum of Early Digital Humanity</small></span></a>
+  <div class="bar-tools">
+    <span class="prog"></span>
+    <button class="chip" id="snd" type="button" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span class="t">Effects on</span></button>
+    <button class="chip" id="roomtone" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span class="t">Room tone</span></button>
+    <button class="chip menu-btn" type="button" aria-expanded="false" aria-controls="archnav">Archive <span aria-hidden="true">☰</span></button>
+  </div>
+</header>
+<nav id="archnav" class="archnav" aria-label="Museum chambers">
+<h2>Arrival</h2><ul>
+<li><a href="index.html" data-room="index">Foyer</a></li>
+<li><a href="artifact.html" data-room="artifact">Terminal 0417</a></li>
+</ul>
+<h2>Communication</h2><ul>
+<li><a href="communication.html" data-room="communication">Lost Messages</a></li>
+<li><a href="language-lab.html" data-room="language-lab">The Language Lab</a></li>
+</ul>
+<h2>Identity</h2><ul>
+<li><a href="identity.html" data-room="identity">Identity: Profiles</a></li>
+</ul>
+<h2>Emotion</h2><ul>
+<li><a href="emotion.html" data-room="emotion">Emotion: Tone Decoder</a></li>
+</ul>
+<h2>Entertainment</h2><ul>
+<li><a href="theatre.html" data-room="theatre" aria-current="page">The Short-Form Theatre</a></li>
+<li><a href="attention-machine.html" data-room="attention-machine">The Attention Machine</a></li>
+</ul>
+<h2>AI</h2><ul>
+<li><a href="ai-gallery.html" data-room="ai-gallery">The AI Gallery</a></li>
+</ul>
+<h2>Memory</h2><ul>
+<li><a href="footprints.html" data-room="footprints">Digital Footprints</a></li>
+<li><a href="human-archive.html" data-room="human-archive">The Human Archive</a></li>
+</ul>
+<h2>The Lives We Left Online</h2><ul>
+<li><a href="future-postcard.html" data-room="future-postcard">Future Postcard</a></li>
+<li><a href="lives.html" data-room="lives">The Lives We Left Online</a></li>
+</ul>
+<h2>Visitor services</h2><ul>
+<li><a href="archive-map.html" data-room="archive-map">Archive Map</a></li>
+<li><a href="curators-office.html" data-room="curators-office">Curators’ Office</a></li>
+</ul>
+</nav>
+<main id="main" class="chamber">
+  <header class="chamber-head">
+    <p class="cat">Wing IV · Entertainment · Gallery 06</p>
+    <h1>The Short-Form Theatre</h1>
+    <p class="lede">An original sample clip in a tall frame. Switch the conventions of 2020s short video on and off, and watch how the same five shots become a different story.</p>
+  </header>
+  <div class="theatre">
+    <div>
+      <div class="clip" id="clip" role="img" aria-label="Sample vertical clip, five shots">
+        <div class="bar-prog" id="bars" aria-hidden="true"></div>
+        <div id="scenes"></div>
+        <div class="side" aria-hidden="true"><span>♥</span>12k<span>💬</span>341<span>↗</span></div>
+        <div class="endcard" id="end"><div><p style="font-family:var(--serif);font-size:1.4rem">The end.</p><p style="color:var(--mute);font-size:.9rem">Without a loop, a story finishes. Viewers decide whether to watch again.</p></div></div>
+      </div>
+      <div class="row" style="justify-content:center;margin-top:1.2rem">
+        <button class="btn" id="rp" type="button">Replay the clip</button>
+        <button class="btn" id="pause" type="button" aria-pressed="false">Pause</button>
+      </div>
+    </div>
+    <div>
+      <p class="mono">Conventions</p>
+      <div class="opts">
+        <label class="switch"><input type="checkbox" id="o1" checked> Captions burned into the frame</label>
+        <label class="switch"><input type="checkbox" id="o2" checked> Fast cuts (under a second per shot)</label>
+        <label class="switch"><input type="checkbox" id="o3" checked> Seamless loop</label>
+        <label class="switch"><input type="checkbox" id="o4"> Beat on every cut (sound)</label>
+      </div>
+      <div class="label spec">
+        <p class="acc">What the visitor is watching</p>
+        <p class="reading" id="tn" aria-live="polite"></p>
+        <span class="truth s">Speculative 2099</span>
+      </div>
+      <div class="label" style="margin-top:1.1rem">
+        <p class="acc">Why these conventions existed</p>
+        <p id="why"></p>
+        <span class="truth v">Verified history</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="reel" aria-labelledby="reel-h">
+    <video id="reel" src="assets/video/reel.mp4" poster="assets/video/reel-poster.jpg" controls muted playsinline loop preload="metadata" width="200" height="356">
+      <track kind="captions" src="assets/video/reel.vtt" srclang="en" label="English" default>
+      Your browser cannot play this video.
+    </video>
+    <div>
+      <p class="cat">Recovered reel 0093</p>
+      <h2 id="reel-h">A six-second clip, recovered whole</h2>
+      <p>The archive holds millions of reels like this one. Most were watched a few times by a few people, then never again. The captions here are a separate text track, which is how many platforms made videos readable without sound.</p>
+      <span class="truth r">Reconstructed exhibit · original video made for this museum</span>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="mono">Three levels of truth in this museum</p>
+      <div class="legend"><span class="truth v">Verified history</span><span class="truth r">Reconstructed exhibit</span><span class="truth s">Speculative 2099</span></div>
+      <p>Every image, sound and film in this museum is original. Nothing you write here leaves your device.</p>
+    </div>
+    <nav class="walk" aria-label="Walk to the next room"><a class="btn" href="emotion.html"><span aria-hidden="true">←</span> Emotion: Tone Decoder</a><a class="btn primary" href="attention-machine.html">Next: The Attention Machine <span class="arr" aria-hidden="true">→</span></a></nav>
+  </div>
+</footer>
+<div class="seam" aria-hidden="true"></div>
+<audio id="hum" src="assets/audio/hum.mp3" loop preload="none"></audio>
+<script src="js/core.js?v=9"></script>
+<script src="js/pages/theatre.js?v=9"></script>
+</body>
+</html>

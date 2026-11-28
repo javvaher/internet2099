@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Attention Machine · Internet 2099</title>
+<meta name="description" content="An invisible curator decided what everyone saw. Nobody had met it.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body data-page="attention-machine">
+<a class="skip" href="#main">Skip to the exhibit</a>
+<header class="bar">
+  <a class="brand" href="index.html"><span class="mark" aria-hidden="true"></span><span><b>INTERNET 2099</b><small>Museum of Early Digital Humanity</small></span></a>
+  <div class="bar-tools">
+    <span class="prog"></span>
+    <button class="chip" id="snd" type="button" aria-pressed="true"><span class="dot" aria-hidden="true"></span><span class="t">Effects on</span></button>
+    <button class="chip" id="roomtone" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span class="t">Room tone</span></button>
+    <button class="chip menu-btn" type="button" aria-expanded="false" aria-controls="archnav">Archive <span aria-hidden="true">☰</span></button>
+  </div>
+</header>
+<nav id="archnav" class="archnav" aria-label="Museum chambers">
+<h2>Arrival</h2><ul>
+<li><a href="index.html" data-room="index">Foyer</a></li>
+<li><a href="artifact.html" data-room="artifact">Terminal 0417</a></li>
+</ul>
+<h2>Communication</h2><ul>
+<li><a href="communication.html" data-room="communication">Lost Messages</a></li>
+<li><a href="language-lab.html" data-room="language-lab">The Language Lab</a></li>
+</ul>
+<h2>Identity</h2><ul>
+<li><a href="identity.html" data-room="identity">Identity: Profiles</a></li>
+</ul>
+<h2>Emotion</h2><ul>
+<li><a href="emotion.html" data-room="emotion">Emotion: Tone Decoder</a></li>
+</ul>
+<h2>Entertainment</h2><ul>
+<li><a href="theatre.html" data-room="theatre">The Short-Form Theatre</a></li>
+<li><a href="attention-machine.html" data-room="attention-machine" aria-current="page">The Attention Machine</a></li>
+</ul>
+<h2>AI</h2><ul>
+<li><a href="ai-gallery.html" data-room="ai-gallery">The AI Gallery</a></li>
+</ul>
+<h2>Memory</h2><ul>
+<li><a href="footprints.html" data-room="footprints">Digital Footprints</a></li>
+<li><a href="human-archive.html" data-room="human-archive">The Human Archive</a></li>
+</ul>
+<h2>The Lives We Left Online</h2><ul>
+<li><a href="future-postcard.html" data-room="future-postcard">Future Postcard</a></li>
+<li><a href="lives.html" data-room="lives">The Lives We Left Online</a></li>
+</ul>
+<h2>Visitor services</h2><ul>
+<li><a href="archive-map.html" data-room="archive-map">Archive Map</a></li>
+<li><a href="curators-office.html" data-room="curators-office">Curators’ Office</a></li>
+</ul>
+</nav>
+<main id="main" class="chamber">
+  <header class="chamber-head">
+    <p class="cat">Wing IV · Entertainment · Gallery 07</p>
+    <h1>The Attention Machine</h1>
+    <p class="lede">Ten fictional posts. One lever. Pull a ranking rule and watch the machine reorder what you see first. Select any post to read its exhibit label.</p>
+  </header>
+  <div class="machine">
+    <div class="levers">
+      <fieldset style="border:0;padding:0;margin:0;display:grid;gap:.6rem">
+        <legend class="mono" style="margin-bottom:.6rem">Ranking rule</legend>
+        <label class="lever"><input type="radio" name="rule" value="new" checked><span>Newest first<small>Time only.</small></span></label>
+        <label class="lever"><input type="radio" name="rule" value="friends"><span>Friends first<small>People you know, then the rest.</small></span></label>
+        <label class="lever"><input type="radio" name="rule" value="likes"><span>Most liked<small>Popularity wins.</small></span></label>
+        <label class="lever"><input type="radio" name="rule" value="react"><span>Most reactions<small>Angry replies count double.</small></span></label>
+        <label class="lever"><input type="radio" name="rule" value="random"><span>Shuffle<small>No rule at all.</small></span></label>
+      </fieldset>
+      <div class="gauge" aria-live="polite">
+        <p class="mono">In your top 5</p>
+        <span id="g1t">Posts from friends</span><div class="g-bar"><i id="g1" style="background:var(--teal)"></i></div>
+        <span id="g2t">Heated posts</span><div class="g-bar"><i id="g2"></i></div>
+      </div>
+      <p class="truth r" style="justify-self:start">Illustrative simulation</p>
+    </div>
+    <div>
+      <ol class="feed" id="feed"></ol>
+      <div class="label" style="margin-top:1.6rem">
+        <p class="acc">What this shows, and what it does not</p>
+        <p>Social feeds of the 2020s were ranked by software. This machine uses five invented rules to show the idea: the rule decides what reaches the top. Real platforms combined many more signals, changed them often, and did not publish exact formulas.</p>
+        <span class="truth v">Verified history</span>
+      </div>
+    </div>
+  </div>
+  <dialog id="dlg" aria-labelledby="dlg-t">
+    <p class="mono" id="dlg-acc"></p>
+    <h2 id="dlg-t"></h2>
+    <p id="dlg-body" style="font-size:1.1rem"></p>
+    <p class="reading" id="dlg-r"></p>
+    <p><span class="truth s">Speculative 2099</span></p>
+    <form method="dialog"><button class="btn" type="submit">Return to the feed</button></form>
+  </dialog>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <p class="mono">Three levels of truth in this museum</p>
+      <div class="legend"><span class="truth v">Verified history</span><span class="truth r">Reconstructed exhibit</span><span class="truth s">Speculative 2099</span></div>
+      <p>Every image, sound and film in this museum is original. Nothing you write here leaves your device.</p>
+    </div>
+    <nav class="walk" aria-label="Walk to the next room"><a class="btn" href="theatre.html"><span aria-hidden="true">←</span> The Short-Form Theatre</a><a class="btn primary" href="ai-gallery.html">Next: The AI Gallery <span class="arr" aria-hidden="true">→</span></a></nav>
+  </div>
+</footer>
+<div class="seam" aria-hidden="true"></div>
+<audio id="hum" src="assets/audio/hum.mp3" loop preload="none"></audio>
+<script src="js/core.js?v=9"></script>
+<script src="js/pages/attention-machine.js?v=9"></script>
+</body>
+</html>
